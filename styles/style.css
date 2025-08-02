@@ -1,0 +1,96 @@
+body {
+    background-image: url(/images/bg-repeat.jpg);
+    background-size: auto 100vh;
+    background-repeat: repeat-x;
+    font-family: sans-serif;
+}
+
+main {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+}
+
+.sobre {
+    width: 500px;
+    color: white;
+    font-size: 20px;
+}
+
+.sobre h1 {
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 680px;
+    background-color: white;
+}
+
+.formulario ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 470px;
+    list-style-type: none;
+}
+
+.linha {
+    width: 500px;
+    height: 60px;
+    display: inline-block;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding-left: 20px;
+    font-size: 20px;
+}
+
+.texto {
+    width: 500px;
+    height: 170px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-top: 15px;
+}
+
+.formulario span {
+    font-size: 25px;
+    margin-right: 310px;
+}
+
+.formulario button {
+    background-color: #3bcc87;
+    width: 520px;
+    height: 70px;
+    margin-top: 30px;
+    color: white;
+    font-size: 20px;
+    border: 0;
+    border-radius: 10px;
+}
+
+.formulario button:hover {
+    background-color: #2f9e68;
+}
+
+.campo-vazio input, .campo-vazio textarea {
+    border-color: red;
+}
+
+.campo-vazio::after {
+    content: "campo obrigatório";
+    color: red;
+    display: block;
+}
+
+.campo-preenchido input, .campo-preenchido textarea {
+    border-color: #3bcc87;
+}

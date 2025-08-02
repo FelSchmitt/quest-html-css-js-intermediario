@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quest HTML/CSS/JS Intermediário - Formulário</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+
+<body>
+    <main>
+        <section class="sobre">
+            <h1>Ficou com dúvida? <br>
+                Nos mande uma mensagem!
+            </h1>
+            <p>
+                Caso tenha ficado com qualquer dúvida basta nos enviar
+                uma mensagem e entraremos em contato em menos de 24h.
+            </p>
+        </section>
+        <div class="formulario">
+            <ul>
+                <li class="campo">
+                    <input type="text" name="nome" id="nome" placeholder="Nome Completo *" class="preencher linha">
+                </li>
+                <li class="campo">
+                    <input type="email" name="email" id="email" placeholder="Email *" class="preencher linha">
+                </li>
+                <li class="campo">
+                    <input type="tel" name="telefone" id="telefone" placeholder="Telefone *" class="preencher linha">
+                </li>
+                <li class="campo">
+                    <textarea name="mensagem" id="mensagem" placeholder="Mensagem *" class="preencher texto"></textarea>
+                </li>
+            </ul>
+            <span>*campos obrigatórios</span>
+            <button onclick="verificarCampos()">Enviar</button>
+        </div>
+    </main>
+    <script src="./script/index.js"></script>
+</body>
+
+</html>
